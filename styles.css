@@ -1,0 +1,76 @@
+
+body { 
+    margin:0;
+    background-color: #233D4D;
+}
+
+.title-container { 
+    margin-bottom: 100px;
+}
+
+.title { 
+    color:white;
+}
+
+.start>span { 
+    border:solid black 2px;
+    border-radius: 5px;
+    padding:5px;
+}
+.start>span:hover { 
+    cursor:pointer;
+}
+
+.game-board__container {
+    display:flex;
+    justify-content: center;
+}
+
+.game-board { 
+    display:grid;
+    gap:80px;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: repeat(2,1fr);
+}
+
+.box { 
+    padding:50px;
+    border-radius: 10px;
+    border:solid black 5px;
+    transition: transform 0.15s, filter 0.15s;
+}
+
+.box.flash {
+    transform: scale(1.08);
+    filter: brightness(1.5);
+}
+
+.box:hover { 
+    cursor:pointer;
+}
+
+.green { 
+    background-color: green;
+}
+
+.red { 
+    background-color: red;
+}
+
+.yellow { 
+    background-color: yellow;
+}
+
+.blue { 
+    background-color: blue;
+}
+
+/* GENERAL CLASSES  */
+.center-text { 
+    text-align: center;
+}
+.press-start-2p-regular {
+  font-family: "Press Start 2P", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
